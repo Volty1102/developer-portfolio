@@ -1,7 +1,9 @@
 body {
-    font-family: sans-serif;
+    box-sizing: border-box;
+    margin: 0 auto;
     max-width: 900px;
-    margin: 3rem auto;
+    width: 100%;
+    font-family: sans-serif;
     padding-inline: 1.5rem;
 }
 
@@ -20,16 +22,37 @@ ul li {
 
 nav ul {
     display: flex;
+    padding-inline: 2rem;
+    justify-content: space-between;
     flex-wrap: wrap;
-    gap: 1rem;
+    gap: 4em;
     list-style: none;
-    padding: 0;
 }
 
 
 a {
-    color: black;
+    color: white;
     text-decoration: none;
-    background-color: white;
     cursor: pointer;
+}
+
+.nav-page {
+    color: white;
+    margin: 0;
+    padding: 0 .5rem;
+    background-color: rgb(62, 48, 109);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    transition: color 0.2s ease;
+}
+
+.nav-page p {
+    font-size: 2rem;
+    font-weight: bold;
+}
+
+.nav-page a:hover {
+    color: gray;
 }
